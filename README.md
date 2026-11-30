@@ -13,7 +13,7 @@ Enslig forsørger - min side
 ## Kjør lokalt mot preprod:
 
 1. Hent token fra
-   - `https://tokenx-token-generator.intern.dev.nav.no/api/obo?aud=dev-gcp:teamfamilie:familie-ef-soknad-api`
+    - `https://tokenx-token-generator.intern.dev.nav.no/api/obo?aud=dev-gcp:teamfamilie:familie-ef-soknad-api`
 2. `.env` må inneholde følgende
 ```
 TOKENX_API=<ACCESS_TOKEN>
