@@ -21,7 +21,7 @@
         "@navikt/ds-react": "8.23.1",
         "@navikt/ds-tokens": "8.23.1",
         "@navikt/nav-dekoratoren-moduler": "4.6.1",
-        "axios": "1.21.1",
+        "axios": "1.22.0",
         "cookie-parser": "1.4.7",
         "date-fns": "4.4.0",
         "dotenv": "18.0.10",
